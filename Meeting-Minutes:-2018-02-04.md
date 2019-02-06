@@ -19,7 +19,7 @@ Requirements to focus on:
      - a POST should insert the post 
      - a GET with a postfixed "postid" should return the post
      - a GET without a postfixed "postid" should return a list of all "PUBLIC" visibility posts on your node
-     - implement an alias http://service/posts/postid for Winter 2015 term projects.
+     - implement an alias http://service/posts/postid for Winter 2019 term projects.
 
 Discussion:
 Author class should have both posts and friends.
