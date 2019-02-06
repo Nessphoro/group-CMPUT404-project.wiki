@@ -26,7 +26,7 @@ Author class should have both posts and friends.
 
 MIT/Apache2 license is fine.
 
-Will be working with Django. Discussion to be had about MongoDB/ SQLlite.
+Will be working with Django. Discussion to be had about MongoDB/ SQLite.
 
 Do some research on pug, djinga instead of using Django templates potentially. Links below:
 Pug: https://github.com/pugjs/pug
