@@ -30,7 +30,7 @@ Will be working with Django. Discussion to be had about MongoDB/ SQLite.
 
 Do some research on pug, djinga instead of using Django templates potentially. Links below:
 Pug: https://github.com/pugjs/pug
-Djinga: https://pypi.org/project/djinga/
+Jinja: http://jinja.pocoo.org/
 
 Upcoming tasks:
 Meet on Wednesday to confirm and divide tasks.
