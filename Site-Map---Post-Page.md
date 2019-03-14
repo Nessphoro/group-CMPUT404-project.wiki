@@ -1,4 +1,4 @@
-# Url: 
+# Urls: 
 * 'Post/<uuid:pk>/' , 
 * 'Post/edit/<uuid:pk>' , 
 * 'Post/delete/<uuid:pk>' , 
