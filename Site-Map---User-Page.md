@@ -12,5 +12,7 @@ This is the users profile page, where they can set their information, accept or 
 
 ### Links:
 [Author](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Author-Page)
+
 [Home](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Home-Page)
+
 [Post](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Post-Page)
