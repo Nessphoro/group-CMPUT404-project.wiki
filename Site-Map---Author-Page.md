@@ -2,7 +2,7 @@
 * 'Author/<uuid:pk>' - The page is in the Author category, with a given ID code
 
 # Views:
-* authorDetailedView - A Detailed View customized to convey the Authors profile information. 
+* authorDetailedView - A view customized to convey the Authors profile information, friends, and posts.
 
 # Templates:
 * DetailView - A generic display view provided by Django
