@@ -1,8 +1,8 @@
 # Urls: 
-* 'Post/<uuid:pk>/' - The page is in the Post category, with the given Post ID code
-* 'Post/edit/<uuid:pk>' - The page is in the Post category and the edit subcategory, with the given Post ID code
-* 'Post/delete/<uuid:pk>' - The page is in the Post category and the delete subcategory, with the given Post ID code
-* 'Post/create/' - The page where the user creates a new Post
+* 'Post/<uuid:pk>/' - The page is in the Post category, with the given Post ID code.
+* 'Post/edit/<uuid:pk>' - If the page exists and has a given Post ID code it can be edited in the edit subcategory.
+* 'Post/delete/<uuid:pk>' - If the page exists and has a given Post ID code it can be deleted in the delete subcategory.
+* 'Post/create/' - The page where the user creates a new Post.
 
 # Views: 
 * PostDetailView - The view used for the Post page, used to convey the Author, Post, and Comments attached to the post. 
