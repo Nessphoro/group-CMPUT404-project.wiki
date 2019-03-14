@@ -1,20 +1,20 @@
 # Urls: 
-* 'Post/<uuid:pk>/' , 
-* 'Post/edit/<uuid:pk>' , 
-* 'Post/delete/<uuid:pk>' , 
-* 'Post/create/'
+* 'Post/<uuid:pk>/' - The page is in the Post category, with the given Post ID code
+* 'Post/edit/<uuid:pk>' - The page is in the Post category and the edit subcategory, with the given Post ID code
+* 'Post/delete/<uuid:pk>' - The page is in the Post category and the delete subcategory, with the given Post ID code
+* 'Post/create/' - The page where the user creates a new Post
 
 # Views: 
-* PostDetailView, 
-* PostUpdateView, 
-* PostDeleteView, 
-* PostCreateView
+* PostDetailView - The view used for the Post page, used to convey the Author, Post, and Comments attached to the post. 
+* PostUpdateView - The view used for editing Posts, which provides the Post information and allows for new inputs.
+* PostDeleteView - The view used for deleting Posts, which displays the Post and asks the Author whether they want to delete it. 
+* PostCreateView - The view used for creating Posts, which asks the Author for input. 
 
 # Templates: 
-* DetailView, 
-* CreateView, 
-* DeleteView, 
-* CreateView
+* DetailView - A generic display view provided by Django
+* CreateView - A generic display view provided by Django
+* DeleteView - A generic display view provided by Django
+* CreateView - A generic display view provided by Django
 
 ## Actions Supported: 
 Here the user can see the Post, it's Author, and any Comments attached to the post. The user is able to go to the Post Authors profile page, any of the Comment Authors profile pages, the home page, and their own profile page if they are logged in. The primary actions of this page are to added Comments to a Post, rate the Post, and see what people are saying about it. 
