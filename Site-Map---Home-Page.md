@@ -1,10 +1,10 @@
-# Urls
+# Urls:
 * ''
 
 # Views:
 * Index
 
-# Templates
+# Templates:
 * TemplateView
 
 ## Actions Supported:
