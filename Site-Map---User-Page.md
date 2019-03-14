@@ -1,8 +1,8 @@
 # Urls:
-* 'User/<str:pk>/'
+* 'User/<str:pk>/' - The page is in the User category, with a given ID code
 
 # Views:
-* User1
+* User1 - A view used for initial testing, since customized to allow the user to change their profile information, create new posts, and accept or reject friend requests.
 
 # Templates:
 * DetailView
