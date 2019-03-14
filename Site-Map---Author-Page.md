@@ -1,4 +1,4 @@
-# Url:
+# Urls:
 * 'Author/<uuid:pk>'
 * 'User/<str:pk>/'
 
