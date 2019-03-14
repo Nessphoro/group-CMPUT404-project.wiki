@@ -9,4 +9,4 @@
 * DetailView
 
 ## Actions Supported:
-Here the user can see the Authors profile information, the Authors posts (that the user is authorized to view), and both the accounts following the Author and the accounts the Author follows. The primary action of this page is to follow the Author.
+Here the user can see the Authors profile information, the Authors posts (that the user is authorized to view), and both the accounts following the Author and the accounts the Author follows. The user is able to go to the Author pages of any Author listed on the page, or to the Post pages of an Post displayed on the Authors page (that the user is authorized to view). The primary action of this page is to follow the Author.
