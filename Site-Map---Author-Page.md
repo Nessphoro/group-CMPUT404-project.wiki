@@ -14,3 +14,5 @@ Here the user can see the Authors profile information, the Authors posts (that t
 [Home](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Home-Page)
 
 [Post](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Post-Page)
+
+[User](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---User-Page)
