@@ -7,9 +7,9 @@
 * Public Posts
 * Search Bar
 ## Links to
-* User Page (if logged in)
-* Author Pages for the Posts displayed
-* Post Pages for the Posts displayed
+* [User Page](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---User-Page) (if logged in)
+* [Author Pages](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Author-Page) for the Posts displayed
+* [Post Pages](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Post-Page) for the Posts displayed
 
 # User Page
 ## Contents
@@ -21,10 +21,10 @@
 * Followed Authors List
 
 ## Links to
-* Author Pages for Friends and Followed Authors
-* Post Pages for Posts created
-* Home Page
-* Post Pages relevant to notifications
+* [Author Pages](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Author-Page) for Friends and Followed Authors
+* [Post Pages](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Post-Page) for Posts created
+* [Home Page](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Home-Page)
+* [Post Pages](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Post-Page) relevant to notifications
 
 # Author Page
 ## Contents
@@ -33,9 +33,9 @@
 * Author Profile Details
 
 ## Links to
-* Authors Posts
-* User Page (if logged in)
-* Home Page
+* Authors [Post Pages](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Post-Page)
+* [User Page](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---User-Page) (if logged in)
+* [Home Page](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Home-Page)
 
 # Post Page
 ## Contents
@@ -45,7 +45,7 @@
 * Post Rating Options
 
 ## Links to
-* Posts Author Page
-* Comments Author Pages
-* User Page (if logged in)
-* Home Page
+* Posts [Author Page](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Author-Page)
+* Comments [Author Page](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Author-Page)
+* [User Page](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---User-Page) (if logged in)
+* [Home Page](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Home-Page)
