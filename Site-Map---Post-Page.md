@@ -23,3 +23,5 @@ Here the user can see the Post, it's Author, and any Comments attached to the po
 [Home](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Home-Page)
 
 [Author](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Author-Page)
+
+[User](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---User-Page)
