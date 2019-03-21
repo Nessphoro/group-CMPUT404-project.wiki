@@ -44,6 +44,9 @@
 * Add Comment Options
 * Post Rating Options
 
+# UML Diagram
+
+
 ## Links to
 * Posts [Author Page](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Author-Page)
 * Comments [Author Page](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Author-Page)
