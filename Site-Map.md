@@ -45,7 +45,7 @@
 * Post Rating Options
 
 # UML Diagram
-
+![](![404 UML restructured - 2nd draft](https://user-images.githubusercontent.com/22457021/54767054-07e99d00-4bc2-11e9-9089-ce541984b5ce.jpeg))
 
 ## Links to
 * Posts [Author Page](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Author-Page)
