@@ -16,3 +16,6 @@ Here the user can see their feed if logged in, or a selection of public posts if
 [Post](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Post-Page)
 
 [User](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---User-Page)
+
+### Full Description
+This page serves as something like a lobby to the site proper, offering the user access to public posts but not really open until they sign in. The user will primarily use this page to view their feed, sign in, or just as the main-page of a website. 
