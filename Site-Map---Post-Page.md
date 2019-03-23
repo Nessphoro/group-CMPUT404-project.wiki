@@ -25,3 +25,6 @@ Here the user can see the Post, it's Author, and any Comments attached to the po
 [Author](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---Author-Page)
 
 [User](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map---User-Page)
+
+### Full Description
+This page is the backbone of the site, allowing the user to see the entirety of any given post, and participate in the comments attached to it. However, the user will only know this page exists if they have permission to view the given post, otherwise it will not appear in their feed or on the authors page, and any attempt to connect to it directly will result in a 403 error. 
