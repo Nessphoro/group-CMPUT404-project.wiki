@@ -1,8 +1,7 @@
 ### API Root & Overview
 
-We use HTTP Basic Auth and the username and password are separated via '$' instead of ':'. If this is not provided, then it will only return data that is public.
+Basic auth is disabled for the moment, but is supported.
 
-Our RESTFul API is at http://service/api/, built using the django-restframework.
+Our RESTFul API is at http://social.hydrated.app/api/, built using the django-restframework.
 
-Below defines how to access the features required from the requirements.org page and the example provided as per the CMPUT 404 example json document. 
-
+The server is conformant to the spec (almost to an absurdist degree, because the spec is ridiculous in some aspects -- querying a single post will return a posts list with that post as a single element)
