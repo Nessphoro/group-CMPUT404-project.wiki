@@ -105,6 +105,7 @@ The following parameters should be included in the URL path.
 The following parameters should be included in the URL path.
 * id - unique identifier for post.
 
+Example
 ```
 {
 	"query": "addComment",
