@@ -1,5 +1,8 @@
 Welcome to the group-CMPUT404-project wiki!
 
+### Ajax
+Ajax is only used to fetch new comments on the Post page.
+
 ### Site Documentation  
 [Please See](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map)
 ### RESTFul API  
