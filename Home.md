@@ -7,6 +7,8 @@ Ajax is only used to fetch new comments on the Post page.
 FOAF is implemented by recursively querying friends of friends in a DFS manner for each foreign user.
 So if a user http://remote/author/1 is making requests to us, we will first get http://remote/author/1 friends list from http://remote and then for every user returned in that list we will contact the corresponding servers to pull in their friends. This ensures that we always have a stable and true version of who is friends with who.
 
+Example post: `https://social.hydrated.app/Post/3ad37fb1-ca62-464a-9a97-1d7c9120f09e/`
+
 ### Site Documentation  
 [Please See](https://github.com/garyscary/group-CMPUT404-project/wiki/Site-Map)
 ### RESTFul API  
