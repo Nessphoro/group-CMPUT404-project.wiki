@@ -5,6 +5,7 @@ Ajax is only used to fetch new comments on the Post page.
 
 ### Remote Posts
 [Image from FrandZone](https://social.hydrated.app/Post/9abd0c1a-b420-4ad5-97d0-332d8e77e5e0/)
+
 [Post from Connectify with Comments](https://social.hydrated.app/Post/4abc8c4c-3e09-475c-85b5-d89c9ce3f046/)
 
 ### FOAF
